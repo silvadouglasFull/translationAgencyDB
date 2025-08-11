@@ -1,5 +1,4 @@
 version: '3.3'
-
 services:
   mysql:
     image: mysql:8.0
@@ -15,7 +14,7 @@ services:
     ports:
       - "3306:3306"
     networks:
-      - email
+      - translationAgency
 
   phpmyadmin:
     image: phpmyadmin/phpmyadmin
@@ -29,7 +28,7 @@ services:
     ports:
       - "8080:80"
     networks:
-      - email
+      - translationAgency
 
   apache:
     build:
@@ -39,8 +38,8 @@ services:
     ports:
       - "80:80"
     networks:
-      - email
+      - translationAgency
 
 networks:
-  email:
+  translationAgency:
     driver: bridge
