@@ -12,7 +12,7 @@ This project sets up a containerized MySQL database with phpMyAdmin for a virtua
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/silvadouglasFull/eShopDataBase
+git clone https://github.com/silvadouglasFull/translationAgencyDB
 cd eShopDataBase
 ```
 
